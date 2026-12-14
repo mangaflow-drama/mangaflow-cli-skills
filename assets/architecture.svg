@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 486" width="1120" height="486" role="img" aria-labelledby="title desc">
+<title id="title">Where the production state lives</title>
+<desc id="desc">A single conversation grows with each episode. MangaFlow stores project assets and job state in the cloud. The agent sends an approved plan and follows the returned ID.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091020"/><stop offset="1" stop-color="#12243b"/></linearGradient>
+  <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="#63d8ef"/></marker>
+</defs>
+<rect width="1120" height="486" rx="22" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f3f7ff" font-size="21">
+<text x="40" y="51" font-size="17" fill="#bac9dc" font-weight="bold" letter-spacing="2">01   /   SINGLE SESSION</text>
+<text x="1080" text-anchor="end" y="51" font-size="18" fill="#bac9dc">More episodes, more conversation history</text>
+<g fill="#26374e" stroke="#496078"><rect x="40" y="76" width="190" height="55" rx="9"/><rect x="239" y="76" width="264" height="55" rx="9"/><rect x="512" y="76" width="318" height="55" rx="9"/><rect x="839" y="76" width="241" height="55" rx="9" stroke-dasharray="6 6" fill="none"/></g>
+<g text-anchor="middle"><text x="135" y="111">Script</text><text x="371" y="111">+ Cast and assets</text><text x="671" y="111">+ Shots, takes and notes</text><text x="960" y="111" fill="#bac9dc">+ Episode 02 …</text></g>
+<path d="M40 163H1080" stroke="#31445d"/>
+<text x="40" y="205" font-size="17" fill="#63d8ef" font-weight="bold" letter-spacing="2">02   /   MANGAFLOW</text>
+<text x="1080" text-anchor="end" y="205" font-size="18" fill="#badbeb">Workflow as a Tool</text>
+<rect x="40" y="240" width="260" height="196" rx="16" fill="#172942" stroke="#537598"/>
+<rect x="552" y="230" width="528" height="218" rx="16" fill="#102e42" stroke="#3b8fa6"/>
+<g text-anchor="middle">
+<text x="170" y="298" font-size="25" font-weight="bold">Your agent</text>
+<text x="170" y="343" fill="#c6d8ea">Creative direction</text><text x="170" y="375" fill="#c6d8ea">Budget approval</text>
+<g fill="#87e6f8" font-size="18"><text x="426" y="274">Plan via CLI</text><text x="426" y="384">Run ID · status · URL</text></g>
+<path d="M313 293H539 M539 351H313" stroke="#63d8ef" stroke-width="2.5" marker-end="url(#tip)" fill="none"/>
+<text x="816" y="270" font-size="24" font-weight="bold">MangaFlow Cloud</text>
+<g fill="#1b435a"><rect x="571" y="291" width="154" height="57" rx="8"/><rect x="739" y="291" width="154" height="57" rx="8"/><rect x="907" y="291" width="154" height="57" rx="8"/></g>
+<text x="648" y="327">Workflow</text><text x="816" y="327">Canvas</text><text x="984" y="327">Editing</text>
+<path d="M648 348V363H984V348 M816 348V377" fill="none" stroke="#479db4" stroke-width="2"/>
+<rect x="571" y="377" width="490" height="51" fill="#12374a" stroke="#479db4" rx="8"/>
+<text x="816" y="410" fill="#97ebfc" font-size="19">Shared assets · Job history · Receipts</text>
+</g></g></svg>

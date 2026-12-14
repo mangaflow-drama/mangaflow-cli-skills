@@ -1,38 +1,144 @@
-# MangaFlow CLI Skill · 用对话制作和修改 AI 漫剧
+<div align="center">
 
-**MangaFlow CLI Skill 让你用中文指挥 Codex、Claude Code 等 AI 助手，在自己的 MangaFlow 项目里做视频。** 你可以交给它一段剧本，让它拆出分镜、生成镜头并剪成样片，也可以给它一部已有成片，只改其中一句台词。
+<strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ไทย</a>
 
-Skill 是给 AI 助手用的操作指南。它教助手把你的要求转成 MangaFlow CLI 命令，在你登录的工作区里执行。生成的角色图和镜头保存在项目里，你可以打开 MangaFlow 画布查看、挑选，再告诉助手下一步改哪里。
+<p><a href="https://mangaflow.cn"><img src="assets/brand.svg" width="226" alt="MangaFlow"></a></p>
 
-**[前往 MangaFlow 官网安装 CLI 和 Skill →](https://mangaflow.cn/cli/install)**
+<h1>Any Agent. One Prompt. An Entire Series.</h1>
 
-## 它能帮你做哪些事
+<strong>Turn your AI agent into a film studio.</strong>
 
-| 你手里有什么 | 可以交给助手做什么 | 你能看到什么结果 |
-| --- | --- | --- |
-| 一段小说或一集剧本 | 从原文中提取人物、场景和道具，把剧情按出场顺序拆成分镜。做连续剧时，可以接着已有剧集制作。 | 画布上按顺序排列的分镜，以及这些镜头要用的角色和场景。 |
-| 角色设定、参考图或已有素材 | 生成角色造型和场景图，为角色生成音色。先选定满意的形象和声音，再让后续镜头沿用。 | 可挑选的角色图、场景图和可试听的声音样本。 |
-| 准备好的分镜 | 指定要做的镜头、画幅和参考图，查询可用模型和本次生成的积分报价。确认后，先做一镜样片，也可以按选定设置批量生成。 | 对应分镜的图片或视频片段，可以逐镜预览和挑选。 |
-| 已选好的镜头素材 | 把镜头按顺序自动剪成初版，设置字幕、配乐和音效，再打开成片检查节奏。 | 可播放的初剪视频，以及可以继续修改的剪辑工程。 |
-| 一部需要返工的成片 | 指出具体镜头或台词，让助手修改字幕文字或出现时间、用选定音色重读一句对白，或用另一版镜头替换当前片段。 | 可以试听或预览修改结果，再决定是否采用并导出新版。 |
-| 一版准备交付的视频 | 发起 AI 审片，查看问题对应的片段。按你指定的权限创建审片链接，或导出成片。 | 可定位的问题清单、供同事查看的审片链接，或可下载的视频文件。 |
+<a href="https://mangaflow.cn/cli/install"><img alt="MangaFlow CLI" src="https://img.shields.io/badge/MangaFlow-CLI-1685e6"></a> <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-Skills-087e82"></a> <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/commits/main/"><img alt="GitHub · main" src="https://img.shields.io/github/last-commit/mangaflow-duanju/mangaflow-cli-skills"></a>
 
-## 拿一个镜头试试
+<a href="#start">Quick start</a> · <a href="#architecture">How it works</a> · <a href="#studio">Studio tour</a> · <a href="#agents">Agent setup</a> · <a href="#examples">Examples</a> · <a href="#faq">FAQ</a> · <a href="#community">Contribute</a>
 
-假设你要做一段“女孩在雨夜站台发现一封信”的漫剧，可以先把下面这段话发给助手。
+</div>
 
-> 帮我把这段戏拆成三个镜头。先让我看看女孩的造型，再用选中的造型做第一个镜头，拍她低头打开信封，站台灯光映在湿漉漉的地面上。生成前先告诉我需要多少积分，等我确认。
+MangaFlow is an AI filmmaking platform for short drama series and motion comics. Its Agent Skills bring script-to-video production into your local assistant. Go from storyboard generation to a test shot on the infinite canvas, then review an editable cut. You decide which takes to keep and what to spend.
 
-你可以在画布里打开这段样片，再请助手继续。
+<p align="center">
+  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><img src="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-preview.gif" alt="MangaFlow demo showing the script, storyboard, voice and video nodes" width="640"></a><br>
+  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><strong>↓ Download the demo</strong></a> · 29 seconds · Mandarin · MP4
+</p>
 
-> 第一镜的角色造型可以，后面两个镜头沿用它。等素材齐了，把三镜剪在一起，加上字幕，给我看初剪。
+<a name="start"></a>
 
-做已有项目时，也可以直接说“打开第二集的成片，把最后一句字幕提前半秒”。助手会从对应的剪辑工程开始。
+## Quick start
 
-## 安装与开始使用
+### 1. Install the CLI and Skill
 
-1. 打开[官方安装页](https://mangaflow.cn/cli/install)，复制适用于你的 AI 助手的安装说明。支持 macOS、Windows 和 Linux。
-2. 把说明粘贴到 Codex 或 Claude Code，按提示安装 CLI、加载 Skill，并登录有项目访问权限的 MangaFlow 账号。
-3. 发一段剧本，或告诉助手要继续哪个画布、哪一集、哪部成片。可用模型和功能以当前工作区为准。
+Use the official installer with Node.js 20.18.1+ and npm. For Codex, run the following in an empty directory after reviewing the script. It installs the CLI globally and replaces the bundled Skill in the target directory. For other agents or this repository’s edition, see the setup guide first. [Installation](https://mangaflow.cn/cli/install) · [Compatibility matrix](docs/agents.md)
 
-[完整 Skill 指南](skills/mangaflow-cli/SKILL.md) · [版本更新记录](skills/mangaflow-cli/CHANGELOG.md)
+**macOS / Linux / PowerShell 7+** · Windows PowerShell 5.1 → `curl.exe`
+
+```sh
+curl -fsSL https://tos.taojinseek.com/mangaflow-cli/releases/install.cjs -o install.cjs
+```
+
+```sh
+node install.cjs --channel production
+mangaflow --version
+mangaflow auth status
+```
+
+Restart the agent. If signed out, run `mangaflow login web` and approve in your browser. Check `mangaflow capabilities` in the same workspace. Never paste a token into chat.
+
+### 2. Give your agent a folder of scripts or a ZIP it can unpack locally
+
+```text
+Use the MangaFlow Skill in Workflow mode. Turn these scripts into a short drama series.
+Keep the cast, wardrobe and visual style consistent. Compare suitable models by current cost.
+Plan the characters, locations, storyboards, video, voices, score, effects and automatic edit.
+Show the scope, estimated total and any unpriced work. Wait for my approval before paid work.
+Return an MP4 per episode and a Jianying draft where available.
+```
+
+> One brief can start several separately priced stages. The CLI connects to a commercial cloud service. Check the actual quote before approving a batch, even when the amount due at launch is zero.
+
+<a name="architecture"></a>
+
+## How multi-agent orchestration works across episodes
+
+Connecting separate generation APIs leaves you to tune prompts, compare providers and recover failed shots. Those decisions get expensive across a series. MangaFlow keeps model options, reusable assets and job receipts in one project. Compare the cost of a usable take, including retries.
+
+![Single-session history compared with MangaFlow jobs and shared assets](assets/architecture.svg)
+
+With a single chat, each episode adds more scripts, shots and notes to the conversation. With **Workflow as a Tool**, the agent passes an approved scope to MangaFlow. Internal agents and scheduled jobs handle production stages. The caller keeps IDs, reviews exceptions and returns to saved results.
+
+A smaller tool-capable model can follow the same steps as a flagship model. Designing for 100, 500 or 1,000 episodes is an architectural goal. No throughput or reliability benchmark at those scales is claimed.
+
+<a name="studio"></a>
+
+## Studio tour
+
+### Workflow · From script to video
+
+Parse scripts into characters, locations and props. Approve references, match voices and check framing before batch video production. On enabled deployments, an existing episode batch can run through storyboard video. Automatic editing is a separate step.
+
+![Storyboard prompts and reference assets](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/storyboards.webp)
+
+[Workflow ↗](docs/workflow-batch.md) · [Full gallery](docs/gallery.md)
+
+### Canvas · Direct a scene
+
+Explore costume and lighting with AI image generation. Connect a reference to a video node, compare takes and adjust the camera or actor positions. Watch the node graph beside the Agent panel. Check the saved result before moving on.
+
+![Connected image nodes with the Agent panel on the right](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/canvas.png)
+
+[Canvas ↗](skills/mangaflow-cli/commands/canvas-pipeline.md) · [Full gallery](docs/gallery.md)
+
+### Editing · Finish the episode
+
+Cut selected shots with subtitles, music and sound effects when enabled. Review the timeline, change a voice or reread one mispronounced word. Replace a single shot, run AI review and download the MP4 or available Jianying draft. Burned-in subtitle removal is a separate Canvas tool.
+
+![Film Center preview and multitrack timeline](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/timeline.png)
+
+[Editing ↗](skills/mangaflow-cli/commands/film-center.md) · [Full gallery](docs/gallery.md)
+
+### AI director decisions and model selection
+
+For AI video generation, try a quiet exchange and an action shot before committing to a model such as MiniMax H3, if available. Keep references fixed. Compare character consistency, camera movement, timing and cost. Rework the weaker shot. The current project catalog and quote determine availability and pricing.
+
+<a name="agents"></a>
+
+## Agent setup
+
+Use an agent that can run local commands, read project files and reach MangaFlow. Codex and Claude Code use different directories. WorkBuddy has a dedicated connector. Check the matrix for other hosts and verification levels.
+
+[Compatibility matrix](docs/agents.md) · [Installation](https://mangaflow.cn/cli/install) · [Command guide](skills/mangaflow-cli/SKILL.md)
+
+<a name="examples"></a>
+
+## Try a scene at a rainy station
+
+> Canvas · Design a courier in a yellow raincoat. Quote two portraits under a platform light and wait for approval.
+
+> Video · Use the selected portrait. Push in as she opens a wet envelope. Hold on her reaction. Quote one shot first.
+
+> Editing · Cut the three selected shots, let the train whistle bridge the cut and add subtitles. Show the quote.
+
+> Repair · In episode 2, reread only the place name in the last line. Keep the picture and let me audition it before applying.
+
+<a name="faq"></a>
+
+## FAQ
+
+**Can I start with one episode?**
+
+Yes. New single episodes default to Canvas. An explicit mode or an existing project takes precedence.
+
+**What if the agent disconnects?**
+
+Look up the original run or job ID. Check saved output and billing before retrying. A wait timeout does not cancel the job.
+
+**What is public?**
+
+This repository contains instructions and examples. The CLI is distributed separately. Cloud generation needs an account and may consume points. No standalone open-source license is included here.
+
+<a name="community"></a>
+
+## Contribute
+
+Report a problem with the agent, OS, CLI version, expected result and redacted output. For a documentation change, include a reproducible example. Keep credentials, private scripts and share links out of issues.
+
+[Report an issue](https://github.com/mangaflow-duanju/mangaflow-cli-skills/issues) · [Release notes](docs/release.md) · [MangaFlow](https://mangaflow.cn)
