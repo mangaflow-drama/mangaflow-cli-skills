@@ -8,7 +8,7 @@
 
 <strong>Any Agent. One Prompt. An Entire Series.</strong>
 
-<a href="https://mangaflow.cn/cli/install"><img alt="MangaFlow CLI" src="https://img.shields.io/badge/MangaFlow-CLI-1685e6"></a> <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-Skills-087e82"></a> <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/commits/main/"><img alt="GitHub · main" src="https://img.shields.io/github/last-commit/mangaflow-duanju/mangaflow-cli-skills"></a>
+<a href="https://mangaflow.cn/cli/install"><img alt="MangaFlow CLI" src="https://img.shields.io/badge/MangaFlow-CLI-1685e6"></a> <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-Skills-087e82"></a> <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/commits/main/"><img alt="GitHub · main" src="https://img.shields.io/github/last-commit/mangaflow-drama/mangaflow-cli-skills"></a>
 
 <a href="#start">Bắt đầu</a> · <a href="#architecture">Kiến trúc</a> · <a href="#studio">Công cụ</a> · <a href="#agents">Kết nối trợ lý</a> · <a href="#examples">Ví dụ</a> · <a href="#faq">Hỏi đáp</a> · <a href="#community">Đóng góp</a>
 
@@ -17,8 +17,8 @@
 MangaFlow là nền tảng sản xuất phim ngắn nhiều tập và truyện tranh chuyển động bằng AI. Với Skill này, trợ lý trên máy của bạn có thể chuyển kịch bản thành phân cảnh, thử một cảnh trên bảng vẽ vô hạn rồi gửi lại bản dựng để bạn chỉnh tiếp. Bạn chọn cảnh và duyệt chi phí.
 
 <p align="center">
-  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><img src="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-preview.gif" alt="Từ kịch bản đến phân cảnh, giọng thoại và video" width="640"></a><br>
-  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><strong>↓ Tải video đầy đủ</strong></a> · 29 giây · Tiếng Trung · MP4
+  <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><img src="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-preview.gif" alt="Từ kịch bản đến phân cảnh, giọng thoại và video" width="640"></a><br>
+  <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><strong>↓ Tải video đầy đủ</strong></a> · 29 giây · Tiếng Trung · MP4
 </p>
 
 <a name="start"></a>
@@ -75,7 +75,7 @@ Mô hình nhỏ có khả năng gọi công cụ cũng dùng được quy trình
 
 Tách nhân vật, bối cảnh và đạo cụ. Duyệt hình tham chiếu và ghép giọng nhân vật. Kiểm tra bố cục rồi tạo video cho các phân cảnh của nhiều tập đã đăng ký nếu hệ thống hỗ trợ. Dựng tự động là bước riêng.
 
-![Phân cảnh và tư liệu tham chiếu](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/storyboards.webp)
+![Phân cảnh và tư liệu tham chiếu](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/storyboards.webp)
 
 [Workflow ↗](docs/workflow-batch.md) · [Tất cả ảnh màn hình](docs/gallery.md)
 
@@ -83,7 +83,7 @@ Tách nhân vật, bối cảnh và đạo cụ. Duyệt hình tham chiếu và 
 
 Tạo ảnh để so sánh ánh sáng và trang phục. Nối ảnh đã chọn với nút video, thử góc máy và cách di chuyển của diễn viên. Theo dõi các nút bên cạnh bảng trợ lý phía phải, kiểm tra kết quả đã lưu rồi chỉnh tiếp.
 
-![Các nút ảnh và bảng trợ lý bên phải](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/canvas.png)
+![Các nút ảnh và bảng trợ lý bên phải](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/canvas.png)
 
 [Canvas ↗](skills/mangaflow-cli/commands/canvas-pipeline.md) · [Tất cả ảnh màn hình](docs/gallery.md)
 
@@ -91,7 +91,7 @@ Tạo ảnh để so sánh ánh sáng và trang phục. Nối ảnh đã chọn 
 
 Ghép các cảnh đã chọn, thêm phụ đề, nhạc và hiệu ứng khi có hỗ trợ. Đổi giọng hoặc đọc lại đúng từ bị sai, thay một cảnh rồi dùng AI rà soát. Tải MP4 hoặc dự án Jianying nếu có. Xóa phụ đề đã in vào hình bằng công cụ riêng trên Canvas.
 
-![Xem trước phim với dòng thời gian nhiều lớp](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/timeline.png)
+![Xem trước phim với dòng thời gian nhiều lớp](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/timeline.png)
 
 [Editing ↗](skills/mangaflow-cli/commands/film-center.md) · [Tất cả ảnh màn hình](docs/gallery.md)
 
@@ -141,4 +141,4 @@ Kho này cung cấp Skill và ví dụ. CLI được phân phối riêng. Tạo 
 
 Khi báo lỗi, hãy ghi tên trợ lý, hệ điều hành, phiên bản CLI, kết quả mong đợi và nhật ký đã ẩn thông tin riêng. Hoan nghênh bản sửa tài liệu có ví dụ tái hiện. Đừng đăng mã truy cập, kịch bản riêng hay liên kết duyệt phim.
 
-[Báo lỗi](https://github.com/mangaflow-duanju/mangaflow-cli-skills/issues) · [Ghi chú phát hành](docs/release.md) · [MangaFlow](https://mangaflow.cn)
+[Báo lỗi](https://github.com/mangaflow-drama/mangaflow-cli-skills/issues) · [Ghi chú phát hành](docs/release.md) · [MangaFlow](https://mangaflow.cn)

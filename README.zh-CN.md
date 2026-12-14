@@ -8,7 +8,7 @@
 
 <strong>Any Agent. One Prompt. An Entire Series.</strong>
 
-<a href="https://mangaflow.cn/cli/install"><img alt="MangaFlow CLI" src="https://img.shields.io/badge/MangaFlow-CLI-1685e6"></a> <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-Skills-087e82"></a> <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/commits/main/"><img alt="GitHub · main" src="https://img.shields.io/github/last-commit/mangaflow-duanju/mangaflow-cli-skills"></a>
+<a href="https://mangaflow.cn/cli/install"><img alt="MangaFlow CLI" src="https://img.shields.io/badge/MangaFlow-CLI-1685e6"></a> <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-Skills-087e82"></a> <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/commits/main/"><img alt="GitHub · main" src="https://img.shields.io/github/last-commit/mangaflow-drama/mangaflow-cli-skills"></a>
 
 <a href="#start">快速开始</a> · <a href="#architecture">生产架构</a> · <a href="#studio">三种创作方式</a> · <a href="#agents">国内外 Agent 接入</a> · <a href="#examples">创作示例</a> · <a href="#faq">常见问题</a> · <a href="#community">参与改进</a>
 
@@ -17,8 +17,8 @@
 MangaFlow 是面向创作者和制作团队的 AI 漫剧与短剧制作平台。把分集剧本交给本地 Agent，它可以通过这个 Skill 调用工作流、在无限画布上试镜，再把成片和可继续修改的剪辑工程交给你。用哪版镜头、花多少积分，由你决定。
 
 <p align="center">
-  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><img src="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-preview.gif" alt="从剧本进入画布，查看分镜、配音与镜头生成" width="640"></a><br>
-  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><strong>↓ 下载《一键一部短剧》重制版</strong></a> · 29 秒 · 中文 · MP4
+  <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><img src="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-preview.gif" alt="从剧本进入画布，查看分镜、配音与镜头生成" width="640"></a><br>
+  <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><strong>↓ 下载《一键一部短剧》重制版</strong></a> · 29 秒 · 中文 · MP4
 </p>
 
 <a name="start"></a>
@@ -75,7 +75,7 @@ mangaflow auth status
 
 从原稿提取人物、场景和道具，复用角色造型并匹配音色。先看构图和分镜节奏。已开放批次功能的工作区可以把已有多集推进到分镜视频，再单独发起自动剪辑。
 
-![工作流分镜、提示词和参考资产](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/storyboards.webp)
+![工作流分镜、提示词和参考资产](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/storyboards.webp)
 
 [Workflow ↗](docs/workflow-batch.md) · [全部真实截图](docs/gallery.md)
 
@@ -83,7 +83,7 @@ mangaflow auth status
 
 先用生图比较服装和布光，再把定稿参考图连接到视频节点。调整机位、人物调度和运镜，对比不同版本。右侧是 Agent 面板，左侧保留节点关系和结果，随时可以接手细调。
 
-![无限画布的图片节点和右侧 Agent 面板](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/canvas.png)
+![无限画布的图片节点和右侧 Agent 面板](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/canvas.png)
 
 [Canvas ↗](skills/mangaflow-cli/commands/canvas-pipeline.md) · [全部真实截图](docs/gallery.md)
 
@@ -91,7 +91,7 @@ mangaflow auth status
 
 选好镜头后，按服务能力开启 AI 自动剪辑、字幕、配乐和音效。在成片中心调整时间轴、换音色、重读错字或替换单镜，再做 AI 审片，导出 MP4 或可用的剪映工程。视频画面里已压制的字幕可另用画布去字幕工具处理。
 
-![成片中心预览和多轨剪辑时间轴](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/timeline.png)
+![成片中心预览和多轨剪辑时间轴](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/timeline.png)
 
 [Editing ↗](skills/mangaflow-cli/commands/film-center.md) · [全部真实截图](docs/gallery.md)
 
@@ -141,4 +141,4 @@ mangaflow auth status
 
 反馈时请附 Agent 名称、操作系统、CLI 版本、预期结果和脱敏后的错误信息。欢迎提交可复现的文档改进示例。请勿公开令牌、私人剧本和审片链接。
 
-[提交反馈](https://github.com/mangaflow-duanju/mangaflow-cli-skills/issues) · [发布说明](docs/release.md) · [MangaFlow](https://mangaflow.cn)
+[提交反馈](https://github.com/mangaflow-drama/mangaflow-cli-skills/issues) · [发布说明](docs/release.md) · [MangaFlow](https://mangaflow.cn)

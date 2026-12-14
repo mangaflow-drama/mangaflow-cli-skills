@@ -24,7 +24,7 @@ agent-skills, ai-filmmaking, ai-video-generation, ai-image-generation, ai-short-
 
 ## 发布前核对
 
-1. 从 [GitHub 基线](https://github.com/mangaflow-duanju/mangaflow-cli-skills/commit/70e9352edc6c6dbd39fb5345be0f7a3edcecca26) 对比最新主分支，保留上游的 `skills/` 目录。本次只更新首页、文档和两张 SVG。
+1. 从 [GitHub 基线](https://github.com/mangaflow-drama/mangaflow-cli-skills/commit/70e9352edc6c6dbd39fb5345be0f7a3edcecca26) 对比最新主分支，保留上游的 `skills/` 目录。本次只更新首页、文档和两张 SVG。
 2. 将 19 个媒体文件作为同一仓库 `media-v1` Release 的独立附件，沿用文件名。公开后检查下载内容、图片及 GIF 的页面预览。主分支不提交这些附件。
 3. 在 PR 预览中复核浅色和深色主题、手机换行、徽章、六语导航及视频文件链接。请由维护者确认素材公开权、许可证和仓库设置。没有加入算力金额、固定模型价格、千集实测或排名承诺。
 4. 在干净环境选择一个安装渠道，执行[只读检查](agents.md)。若需上线前真实试产，另行确认预算、工作区、模型和授权范围。先验证一个代表镜头，再决定批量规模。

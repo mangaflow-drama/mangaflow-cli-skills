@@ -8,7 +8,7 @@
 
 <strong>Any Agent. One Prompt. An Entire Series.</strong>
 
-<a href="https://mangaflow.cn/cli/install"><img alt="MangaFlow CLI" src="https://img.shields.io/badge/MangaFlow-CLI-1685e6"></a> <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-Skills-087e82"></a> <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/commits/main/"><img alt="GitHub · main" src="https://img.shields.io/github/last-commit/mangaflow-duanju/mangaflow-cli-skills"></a>
+<a href="https://mangaflow.cn/cli/install"><img alt="MangaFlow CLI" src="https://img.shields.io/badge/MangaFlow-CLI-1685e6"></a> <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-Skills-087e82"></a> <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/commits/main/"><img alt="GitHub · main" src="https://img.shields.io/github/last-commit/mangaflow-drama/mangaflow-cli-skills"></a>
 
 <a href="#start">빠른 시작</a> · <a href="#architecture">작동 방식</a> · <a href="#studio">제작 도구</a> · <a href="#agents">에이전트 연결</a> · <a href="#examples">요청 예시</a> · <a href="#faq">자주 묻는 질문</a> · <a href="#community">기여하기</a>
 
@@ -17,8 +17,8 @@
 MangaFlow는 숏폼 드라마와 모션 코믹스를 여러 편씩 만드는 AI 영상 제작 플랫폼입니다. 이 Skill을 연결하면 로컬 에이전트가 대본을 콘티로 옮기고, 무한 캔버스에서 테스트 영상을 만든 뒤 편집 가능한 가편집본을 전달합니다. 어떤 장면을 쓸지, 비용을 얼마나 쓸지는 제작자가 정합니다.
 
 <p align="center">
-  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><img src="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-preview.gif" alt="대본을 콘티와 음성, 영상으로 만드는 과정" width="640"></a><br>
-  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><strong>↓ 데모 영상 다운로드</strong></a> · 29초 · 중국어 · MP4
+  <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><img src="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-preview.gif" alt="대본을 콘티와 음성, 영상으로 만드는 과정" width="640"></a><br>
+  <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><strong>↓ 데모 영상 다운로드</strong></a> · 29초 · 중국어 · MP4
 </p>
 
 <a name="start"></a>
@@ -75,7 +75,7 @@ MangaFlow Skill의 워크플로 모드로 이 대본을 숏폼 드라마 시리�
 
 등장인물과 장소, 소품을 추출하고 확정한 설정화와 목소리를 함께 씁니다. 구도를 확인한 뒤 지원 환경에서 등록된 여러 회차의 콘티와 영상 컷을 일괄 생성합니다. 자동 편집은 별도로 진행합니다.
 
-![콘티와 참조 에셋](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/storyboards.webp)
+![콘티와 참조 에셋](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/storyboards.webp)
 
 [Workflow ↗](docs/workflow-batch.md) · [전체 화면 보기](docs/gallery.md)
 
@@ -83,7 +83,7 @@ MangaFlow Skill의 워크플로 모드로 이 대본을 숏폼 드라마 시리�
 
 이미지 생성으로 의상과 조명을 비교하고 선택한 이미지를 영상 노드에 연결하세요. 카메라 위치와 배우의 동선을 바꿔 가며 여러 테이크를 비교합니다. 오른쪽 에이전트 패널 옆에서 노드 관계와 저장된 결과를 확인할 수 있습니다.
 
-![이미지 노드와 오른쪽 에이전트 패널](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/canvas.png)
+![이미지 노드와 오른쪽 에이전트 패널](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/canvas.png)
 
 [Canvas ↗](skills/mangaflow-cli/commands/canvas-pipeline.md) · [전체 화면 보기](docs/gallery.md)
 
@@ -91,7 +91,7 @@ MangaFlow Skill의 워크플로 모드로 이 대본을 숏폼 드라마 시리�
 
 선택한 컷을 이어 붙이고 지원되는 자막, 음악과 효과음을 추가합니다. 타임라인에서 음색을 바꾸거나 잘못 읽은 단어만 다시 녹음하세요. 한 컷만 교체하고 AI 검수를 거쳐 MP4 또는 지원되는 젠잉 프로젝트로 내보낼 수 있습니다. 영상에 박힌 자막은 별도 캔버스 도구로 지웁니다.
 
-![완성본 미리보기와 멀티트랙 타임라인](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/timeline.png)
+![완성본 미리보기와 멀티트랙 타임라인](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/timeline.png)
 
 [Editing ↗](skills/mangaflow-cli/commands/film-center.md) · [전체 화면 보기](docs/gallery.md)
 
@@ -141,4 +141,4 @@ MiniMax H3 등을 쓸 수 있다면 동일한 설정화로 조용한 대화와 �
 
 문제 제보 시 에이전트, OS, CLI 버전, 기대한 결과와 민감 정보를 지운 로그를 첨부해 주세요. 재현 예시가 있는 문서 수정도 환영합니다. 토큰과 비공개 대본, 검수 링크는 제외하세요.
 
-[문제 제보](https://github.com/mangaflow-duanju/mangaflow-cli-skills/issues) · [릴리스 노트](docs/release.md) · [MangaFlow](https://mangaflow.cn)
+[문제 제보](https://github.com/mangaflow-drama/mangaflow-cli-skills/issues) · [릴리스 노트](docs/release.md) · [MangaFlow](https://mangaflow.cn)

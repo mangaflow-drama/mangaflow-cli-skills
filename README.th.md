@@ -8,7 +8,7 @@
 
 <strong>Any Agent. One Prompt. An Entire Series.</strong>
 
-<a href="https://mangaflow.cn/cli/install"><img alt="MangaFlow CLI" src="https://img.shields.io/badge/MangaFlow-CLI-1685e6"></a> <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-Skills-087e82"></a> <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/commits/main/"><img alt="GitHub · main" src="https://img.shields.io/github/last-commit/mangaflow-duanju/mangaflow-cli-skills"></a>
+<a href="https://mangaflow.cn/cli/install"><img alt="MangaFlow CLI" src="https://img.shields.io/badge/MangaFlow-CLI-1685e6"></a> <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-Skills-087e82"></a> <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/commits/main/"><img alt="GitHub · main" src="https://img.shields.io/github/last-commit/mangaflow-drama/mangaflow-cli-skills"></a>
 
 <a href="#start">เริ่มต้น</a> · <a href="#architecture">การทำงาน</a> · <a href="#studio">เครื่องมือผลิต</a> · <a href="#agents">เชื่อมต่อเอเจนต์</a> · <a href="#examples">ตัวอย่าง</a> · <a href="#faq">คำถามที่พบบ่อย</a> · <a href="#community">ร่วมพัฒนา</a>
 
@@ -17,8 +17,8 @@
 MangaFlow คือแพลตฟอร์มผลิตละครสั้นและการ์ตูนเคลื่อนไหวแบบหลายตอนด้วย AI เมื่อติดตั้ง Skill นี้ เอเจนต์ในเครื่องจะช่วยเปลี่ยนบทเป็นสตอรีบอร์ด ทดลองถ่ายบนแคนวาสแบบไม่จำกัดพื้นที่ และส่งงานตัดต่อที่แก้ไขต่อได้ คุณเลือกเทกที่ชอบและอนุมัติงบเอง
 
 <p align="center">
-  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><img src="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-preview.gif" alt="จากบทสู่สตอรีบอร์ด เสียงพากย์ และภาพเคลื่อนไหว" width="640"></a><br>
-  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><strong>↓ ดาวน์โหลดวิดีโอสาธิตฉบับเต็ม</strong></a> · 29 วินาที · ภาษาจีน · MP4
+  <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><img src="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-preview.gif" alt="จากบทสู่สตอรีบอร์ด เสียงพากย์ และภาพเคลื่อนไหว" width="640"></a><br>
+  <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><strong>↓ ดาวน์โหลดวิดีโอสาธิตฉบับเต็ม</strong></a> · 29 วินาที · ภาษาจีน · MP4
 </p>
 
 <a name="start"></a>
@@ -75,7 +75,7 @@ mangaflow auth status
 
 แยกตัวละคร สถานที่ และอุปกรณ์ประกอบฉาก เลือกภาพอ้างอิงและจับคู่เสียง ตรวจองค์ประกอบภาพก่อนสร้างวิดีโอเป็นชุดจากหลายตอนที่มีอยู่เมื่อระบบรองรับ การตัดต่ออัตโนมัติทำแยกอีกขั้น
 
-![สตอรีบอร์ดและสื่ออ้างอิง](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/storyboards.webp)
+![สตอรีบอร์ดและสื่ออ้างอิง](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/storyboards.webp)
 
 [Workflow ↗](docs/workflow-batch.md) · [ภาพหน้าจอทั้งหมด](docs/gallery.md)
 
@@ -83,7 +83,7 @@ mangaflow auth status
 
 สร้างภาพเพื่อเทียบชุดและแสง เชื่อมภาพที่เลือกกับโหนดวิดีโอ ลองเปลี่ยนมุมกล้องกับตำแหน่งนักแสดงแล้วเทียบแต่ละเทก ดูโหนดควบคู่กับแผงเอเจนต์ด้านขวาและตรวจผลที่บันทึกไว้ก่อนทำต่อ
 
-![โหนดภาพและแผงเอเจนต์ด้านขวา](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/canvas.png)
+![โหนดภาพและแผงเอเจนต์ด้านขวา](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/canvas.png)
 
 [Canvas ↗](skills/mangaflow-cli/commands/canvas-pipeline.md) · [ภาพหน้าจอทั้งหมด](docs/gallery.md)
 
@@ -91,7 +91,7 @@ mangaflow auth status
 
 ต่อช็อตที่เลือกพร้อมคำบรรยาย ดนตรี และเสียงประกอบตามบริการที่เปิดใช้ ปรับเสียงหรืออ่านซ้ำเฉพาะคำที่ผิดบนไทม์ไลน์ เปลี่ยนช็อตเดียวแล้วให้ AI ตรวจงาน ดาวน์โหลด MP4 หรือโครงการ Jianying เมื่อรองรับ ส่วนคำบรรยายที่ฝังในภาพใช้เครื่องมือลบบน Canvas แยกต่างหาก
 
-![หน้าต่างดูผลงานและไทม์ไลน์หลายแทร็ก](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/timeline.png)
+![หน้าต่างดูผลงานและไทม์ไลน์หลายแทร็ก](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/timeline.png)
 
 [Editing ↗](skills/mangaflow-cli/commands/film-center.md) · [ภาพหน้าจอทั้งหมด](docs/gallery.md)
 
@@ -141,4 +141,4 @@ mangaflow auth status
 
 เมื่อแจ้งปัญหา โปรดระบุเอเจนต์ ระบบปฏิบัติการ รุ่น CLI ผลที่คาดหวัง และข้อความผิดพลาดที่ลบข้อมูลส่วนตัวแล้ว เรายินดีรับการแก้เอกสารพร้อมตัวอย่างที่ทำซ้ำได้ อย่าเผยแพร่โทเคน บทส่วนตัว หรือลิงก์ตรวจงาน
 
-[แจ้งปัญหา](https://github.com/mangaflow-duanju/mangaflow-cli-skills/issues) · [บันทึกรุ่น](docs/release.md) · [MangaFlow](https://mangaflow.cn)
+[แจ้งปัญหา](https://github.com/mangaflow-drama/mangaflow-cli-skills/issues) · [บันทึกรุ่น](docs/release.md) · [MangaFlow](https://mangaflow.cn)

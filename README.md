@@ -8,7 +8,7 @@
 
 <strong>Turn your AI agent into a film studio.</strong>
 
-<a href="https://mangaflow.cn/cli/install"><img alt="MangaFlow CLI" src="https://img.shields.io/badge/MangaFlow-CLI-1685e6"></a> <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-Skills-087e82"></a> <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/commits/main/"><img alt="GitHub · main" src="https://img.shields.io/github/last-commit/mangaflow-duanju/mangaflow-cli-skills"></a>
+<a href="https://mangaflow.cn/cli/install"><img alt="MangaFlow CLI" src="https://img.shields.io/badge/MangaFlow-CLI-1685e6"></a> <a href="https://agentskills.io/specification"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-Skills-087e82"></a> <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/commits/main/"><img alt="GitHub · main" src="https://img.shields.io/github/last-commit/mangaflow-drama/mangaflow-cli-skills"></a>
 
 <a href="#start">Quick start</a> · <a href="#architecture">How it works</a> · <a href="#studio">Studio tour</a> · <a href="#agents">Agent setup</a> · <a href="#examples">Examples</a> · <a href="#faq">FAQ</a> · <a href="#community">Contribute</a>
 
@@ -17,8 +17,8 @@
 MangaFlow is an AI filmmaking platform for short drama series and motion comics. Its Agent Skills bring script-to-video production into your local assistant. Go from storyboard generation to a test shot on the infinite canvas, then review an editable cut. You decide which takes to keep and what to spend.
 
 <p align="center">
-  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><img src="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-preview.gif" alt="MangaFlow demo showing the script, storyboard, voice and video nodes" width="640"></a><br>
-  <a href="https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><strong>↓ Download the demo</strong></a> · 29 seconds · Mandarin · MP4
+  <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><img src="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-preview.gif" alt="MangaFlow demo showing the script, storyboard, voice and video nodes" width="640"></a><br>
+  <a href="https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/series-demo.mp4"><strong>↓ Download the demo</strong></a> · 29 seconds · Mandarin · MP4
 </p>
 
 <a name="start"></a>
@@ -75,7 +75,7 @@ A smaller tool-capable model can follow the same steps as a flagship model. Desi
 
 Parse scripts into characters, locations and props. Approve references, match voices and check framing before batch video production. On enabled deployments, an existing episode batch can run through storyboard video. Automatic editing is a separate step.
 
-![Storyboard prompts and reference assets](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/storyboards.webp)
+![Storyboard prompts and reference assets](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/storyboards.webp)
 
 [Workflow ↗](docs/workflow-batch.md) · [Full gallery](docs/gallery.md)
 
@@ -83,7 +83,7 @@ Parse scripts into characters, locations and props. Approve references, match vo
 
 Explore costume and lighting with AI image generation. Connect a reference to a video node, compare takes and adjust the camera or actor positions. Watch the node graph beside the Agent panel. Check the saved result before moving on.
 
-![Connected image nodes with the Agent panel on the right](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/canvas.png)
+![Connected image nodes with the Agent panel on the right](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/canvas.png)
 
 [Canvas ↗](skills/mangaflow-cli/commands/canvas-pipeline.md) · [Full gallery](docs/gallery.md)
 
@@ -91,7 +91,7 @@ Explore costume and lighting with AI image generation. Connect a reference to a 
 
 Cut selected shots with subtitles, music and sound effects when enabled. Review the timeline, change a voice or reread one mispronounced word. Replace a single shot, run AI review and download the MP4 or available Jianying draft. Burned-in subtitle removal is a separate Canvas tool.
 
-![Film Center preview and multitrack timeline](https://github.com/mangaflow-duanju/mangaflow-cli-skills/releases/download/media-v1/timeline.png)
+![Film Center preview and multitrack timeline](https://github.com/mangaflow-drama/mangaflow-cli-skills/releases/download/media-v1/timeline.png)
 
 [Editing ↗](skills/mangaflow-cli/commands/film-center.md) · [Full gallery](docs/gallery.md)
 
@@ -141,4 +141,4 @@ This repository contains instructions and examples. The CLI is distributed separ
 
 Report a problem with the agent, OS, CLI version, expected result and redacted output. For a documentation change, include a reproducible example. Keep credentials, private scripts and share links out of issues.
 
-[Report an issue](https://github.com/mangaflow-duanju/mangaflow-cli-skills/issues) · [Release notes](docs/release.md) · [MangaFlow](https://mangaflow.cn)
+[Report an issue](https://github.com/mangaflow-drama/mangaflow-cli-skills/issues) · [Release notes](docs/release.md) · [MangaFlow](https://mangaflow.cn)
